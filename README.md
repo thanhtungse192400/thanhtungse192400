@@ -46,8 +46,8 @@
 #### ⚡ [EV Charging Station Management System](https://github.com/thanhtungse192400/EVchargingSystem) *(Frontend & Map UI)*
 * **Tech Stack:** `C#`, `JavaScript`, `CSS3`, `Interactive Map UI`
 * **Engineering Highlights:**
-  * Designed and built custom **map-based UI** components for locating charging stations, visualizing real-time slot availability, and guiding user booking workflows.
-  * #### 🍞 [P-Bread — <Subtitle / Short Description>](https://github.com/thanhtungse192400/<P-Bread-Repo>) *(Full-Stack / Role)*
+  * Designed and built custom **map-based UI** components for locating charging stations, visualizing real-time slot availability, and guiding user booking workflows. 
+#### 🍞 [P-Bread — <Subtitle / Short Description>](https://github.com/thanhtungse192400/<P-Bread-Repo>) *(Full-Stack / Role)*
 * **Tech Stack:** `Java`, `Spring Boot`, `React`, `PostgreSQL` *(thay bằng tech stack thực tế)*
 * **Engineering Highlights:**
   * <Điểm nổi bật 1: kiến trúc, tính năng cốt lõi hoặc luồng xử lý chính bạn phụ trách.>
