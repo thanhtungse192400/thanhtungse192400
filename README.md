@@ -47,8 +47,9 @@
 * **Tech Stack:** `C#`, `JavaScript`, `CSS3`, `Interactive Map UI`
 * **Engineering Highlights:**
   * Designed and built custom **map-based UI** components for locating charging stations, visualizing real-time slot availability, and guiding user booking workflows. 
-#### 🍞 [P-Bread — <Subtitle / Short Description>](https://github.com/thanhtungse192400/<P-Bread-Repo>) *(Full-Stack / Role)*
-* **Tech Stack:** `Java`, `Spring Boot`, `React`, `PostgreSQL` *(thay bằng tech stack thực tế)*
+#### 🍞 [P-Bread — Bakery POS, VietQR & Cashflow Platform](https://github.com/thanhtungse192400/P-Bread) *(Full-Stack)*
+* **Tech Stack:** `Java 21`, `Spring Boot`, `React`, `TypeScript`, `PostgreSQL (Neon)`, `PayOS VietQR`, `Docker`, `Render`, `Vercel`
 * **Engineering Highlights:**
-  * <Điểm nổi bật 1: kiến trúc, tính năng cốt lõi hoặc luồng xử lý chính bạn phụ trách.>
-  * <Điểm nổi bật 2: tối ưu hiệu năng, bảo mật, thanh toán, hoặc UI/UX.>
+  * Architected a multi-channel POS & 3-fund ledger (**Cash**, **Bank**, **App Wallets**) with **Flyway** migrations, **JWT** auth, ingredient cost tracking, and end-of-day CSV reconciliation.
+  * Implemented concurrency-safe **PayOS VietQR** payments (5-minute TTL, `Idempotency-Key`, `PESSIMISTIC_WRITE` locks) and **HMAC-verified webhooks** synced to a dual-screen customer QR display.
+  * Deployed across **Vercel** (Frontend), **Render** (Dockerized Backend), and **Neon** serverless **PostgreSQL** with **GitHub Actions** CI/CD.
